@@ -1,4 +1,6 @@
 Module Odoo — Gestion des Inscriptions
+
+
 Description du projet
 
 Ce module Odoo a pour objectif de gérer les inscriptions des étudiants et de les associer aux projets pédagogiques.
