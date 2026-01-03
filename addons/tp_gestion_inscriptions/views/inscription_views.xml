@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Window action: opens the list of inscriptions -->
+    <record id="action_tp_inscription" model="ir.actions.act_window">
+        <field name="name">Inscriptions</field>
+        <field name="res_model">tp.inscription</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Menu item: top-level for this module -->
+    <menuitem id="menu_tp_inscription"
+              name="Gestion des Inscriptions"
+              sequence="10"
+              action="action_tp_inscription"/>
+
+    <!-- Tree (list) view:shows all inscriptions in a list. -->
+    <record id="view_tp_inscription_tree" model="ir.ui.view">
+        <field name="name">tp.inscription.tree</field>
+        <field name="model">tp.inscription</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="etudiant"/>
+                <field name="email"/>
+                <field name="projet_id"/>
+                <field name="date_inscription"/>
+                <field name="statut"/>
+            </tree>
+        </field>
+    </record>
+
+    <!-- Form view:allows adding/editing a registration -->
+    <record id="view_tp_inscription_form" model="ir.ui.view">
+        <field name="name">tp.inscription.form</field>
+        <field name="model">tp.inscription</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="etudiant"/>
+                        <field name="email"/>
+                        <field name="projet_id"/>
+                    </group>
+                    <group>
+                        <field name="date_inscription"/>
+                        <field name="statut"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>
